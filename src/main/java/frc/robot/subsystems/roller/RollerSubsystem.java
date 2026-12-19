@@ -1,6 +1,7 @@
 package frc.robot.subsystems.roller;
 
 import edu.wpi.first.math.MathUtil;
+import frc.robot.Constants;
 import edu.wpi.first.wpilibj.DriverStation;
 import edu.wpi.first.wpilibj.smartdashboard.SmartDashboard;
 import edu.wpi.first.wpilibj2.command.Command;
@@ -26,7 +27,7 @@ public class RollerSubsystem extends SubsystemBase {
 
     public Command runAt(double output) {
         // runEnd 自动要求当前 Subsystem；结束或被打断时归零。
-        return runEnd(() -> io.setOutput(MathUtil.clamp(output, -0.25, 0.25)), this::stop);
+        return runEnd(() -> io.setOutput(MathUtil.clamp(output, -Constants.ROLLER_LIMIT, Constants.ROLLER_LIMIT)), this::stop);
     }
 
     @Override
