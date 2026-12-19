@@ -9,18 +9,18 @@ public final class Constants {
 
     public static final int DRIVER_PORT = 0; // DS USB Devices 的第 0 槽
     public static final double DEADBAND = 0.08;
-    public static final double DRIVE_LIMIT = 0.25; // 第一课只展示低输出
+    public static final double DRIVE_LIMIT = 0.50; // 第一课只展示低输出
     public static final double LOOP_SECONDS = 0.02;
     public static final double DRIVE_VELOCITY_KP = 0.04;
     public static final double DRIVE_VELOCITY_KI = 0.0;
-    public static final double DRIVE_VELOCITY_KD = 0.0;
+    public static final double DRIVE_VELOCITY_KD  = 0.0;
     public static final int LEFT_LEADER = 3, LEFT_FOLLOWER = 2;
     public static final int RIGHT_LEADER = 1, RIGHT_FOLLOWER = 0;
     // 原来的 ID 4 和 7 暂保留；请在确认 Tuner X 设备清单后核对并替换。
     public static final int INTAKE_ID = 4;
     public static final int SHOOTER_LEFT_ID = 7;
-    public static final int SHOOTER_RIGHT_ID = -1; // TODO: 填右侧 TalonFX 的实际 CAN ID
-    public static final int FEEDER_ID = -1; // TODO: 填 Feeder VictorSPX 的实际 CAN ID
+    public static final int SHOOTER_RIGHT_ID = 15; // TODO: 填右侧 TalonFX 的实际 CAN ID
+    public static final int FEEDER_ID = 5; // TODO: 填 Feeder VictorSPX 的实际 CAN ID
     // 暂用默认方向，架空逐个验证后再改。
     public static final boolean INTAKE_INVERTED = false;
     public static final boolean SHOOTER_LEFT_INVERTED = false;
