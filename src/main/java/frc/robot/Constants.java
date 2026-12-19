@@ -9,8 +9,8 @@ public final class Constants {
 
     public static final int DRIVER_PORT = 0; // DS USB Devices 的第 0 槽
     public static final double DEADBAND = 0.08;
-    public static final double DRIVE_LIMIT = 1.0;
-    public static final double ROLLER_LIMIT = 1.0;
+    public static final double DRIVE_LIMIT = 0.75;
+    public static final double ROLLER_LIMIT = 0.75;
     public static final double LOOP_SECONDS = 0.02;
     public static final double DRIVE_VELOCITY_KP = 0.04;
     public static final double DRIVE_VELOCITY_KI = 0.0;
