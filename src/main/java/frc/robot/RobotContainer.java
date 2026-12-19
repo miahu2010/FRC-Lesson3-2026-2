@@ -41,7 +41,9 @@ public class RobotContainer {
             }
         }, drive::stop));
         driver.leftBumper().and(DriverStation::isTeleopEnabled)
-                .whileTrue(intake.runAt(0.20).alongWith(feeder.runAt(0.20)));
+                .whileTrue(intake.runAt(0.20));
+        driver.rightBumper().and(DriverStation::isTeleopEnabled)
+                .whileTrue(feeder.runAt(0.20));
         driver.a().and(DriverStation::isTeleopEnabled)
                 .whileTrue(shooterLeft.runAt(0.20).alongWith(shooterRight.runAt(0.20)));
         // Hold X to temporarily stop the drivetrain; releasing it restores manual drive.
